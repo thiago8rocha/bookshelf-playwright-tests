@@ -1,1 +1,1 @@
-{"id":"0349208ad75381c42a48112318a7c631.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/terms.spec.ts:8:7","name":"the API refuses a sign-up that does not accept the terms","status":"passed","testResultsByEnv":{"default":"7248b23e9d029f5929db068c9ff3e381"}}
+{"id":"0349208ad75381c42a48112318a7c631.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/terms.spec.ts:8:7","name":"the API refuses a sign-up that does not accept the terms","status":"passed","testResultsByEnv":{"default":"6b78f4c5e4002281c72c618d6ce81659"}}

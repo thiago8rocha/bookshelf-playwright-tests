@@ -1,1 +1,1 @@
-{"id":"428b87c4863a7d1ce1d061d29b7aa5df.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"dashboard/dashboard.spec.ts:103:7","name":"shows loading state while fetching books","status":"failed","testResultsByEnv":{"default":"b4664a452ac2f217a0e7d4fee7b24334"}}
+{"id":"428b87c4863a7d1ce1d061d29b7aa5df.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"dashboard/dashboard.spec.ts:103:7","name":"shows loading state while fetching books","status":"passed","testResultsByEnv":{"default":"b24d2a781c699e06a87e9369d9f4898c"}}
