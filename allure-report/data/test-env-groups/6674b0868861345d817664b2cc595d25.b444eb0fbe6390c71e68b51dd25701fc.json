@@ -1,1 +1,1 @@
-{"id":"6674b0868861345d817664b2cc595d25.b444eb0fbe6390c71e68b51dd25701fc","fullName":"dashboard/dashboard.spec.ts:87:7","name":"stats update immediately after deleting a book — no reload needed","status":"passed","testResultsByEnv":{"default":"b33bb1d9a705bc4a8ac6d444f98c8728"}}
+{"id":"6674b0868861345d817664b2cc595d25.b444eb0fbe6390c71e68b51dd25701fc","fullName":"dashboard/dashboard.spec.ts:87:7","name":"stats update immediately after deleting a book — no reload needed","status":"passed","testResultsByEnv":{"default":"30ebf9bf2dbc44133ca477c12386a4f6"}}

@@ -1,1 +1,1 @@
-{"id":"c2ce99250747a5181acd0784c48dc345.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/register.spec.ts:94:7","name":"opens the terms of service from the sign-up form","status":"passed","testResultsByEnv":{"default":"32b4fbb4c73721387bf55fe9ae796adb"}}
+{"id":"c2ce99250747a5181acd0784c48dc345.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/register.spec.ts:94:7","name":"opens the terms of service from the sign-up form","status":"passed","testResultsByEnv":{"default":"a941f40790a6ae3dfe9c4d93a57fb29d"}}
