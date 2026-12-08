@@ -1,1 +1,1 @@
-{"id":"306d21599d06d9a5a21e76d4dc9c498b.8e098aee18e8dfe419681df8d62d9842","fullName":"visual/visual.spec.ts:104:9","name":"dashboard with books matches snapshot","status":"passed","testResultsByEnv":{"default":"b5a67e428b240e8d8336c5db2bce84cf"}}
+{"id":"306d21599d06d9a5a21e76d4dc9c498b.8e098aee18e8dfe419681df8d62d9842","fullName":"visual/visual.spec.ts:104:9","name":"dashboard with books matches snapshot","status":"failed","testResultsByEnv":{"default":"78b410dab8c14f0d447af1d28c11ef98"}}
