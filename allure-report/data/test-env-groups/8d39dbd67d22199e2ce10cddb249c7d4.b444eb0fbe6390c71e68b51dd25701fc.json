@@ -1,1 +1,1 @@
-{"id":"8d39dbd67d22199e2ce10cddb249c7d4.b444eb0fbe6390c71e68b51dd25701fc","fullName":"catalog/catalog-moderation.spec.ts:67:7","name":"an admin confirms a new registration from the review queue","status":"passed","testResultsByEnv":{"default":"4d6947642cd4e596b7e8b31a75c63749"}}
+{"id":"8d39dbd67d22199e2ce10cddb249c7d4.b444eb0fbe6390c71e68b51dd25701fc","fullName":"catalog/catalog-moderation.spec.ts:67:7","name":"an admin confirms a new registration from the review queue","status":"passed","testResultsByEnv":{"default":"c0360a15df13b1df2172cb515af76438"}}

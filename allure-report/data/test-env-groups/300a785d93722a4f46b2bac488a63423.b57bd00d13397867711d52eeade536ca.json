@@ -1,1 +1,1 @@
-{"id":"300a785d93722a4f46b2bac488a63423.b57bd00d13397867711d52eeade536ca","fullName":"features/auth/login.feature.spec.js:37:7","name":"Malformed email is blocked","status":"passed","testResultsByEnv":{"default":"41c3d1edb85b6a94c0d403ce17dad601"}}
+{"id":"300a785d93722a4f46b2bac488a63423.b57bd00d13397867711d52eeade536ca","fullName":"features/auth/login.feature.spec.js:37:7","name":"Malformed email is blocked","status":"passed","testResultsByEnv":{"default":"a5cfaec41acd811af05d8b8adef7b642"}}

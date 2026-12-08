@@ -1,1 +1,1 @@
-{"id":"35ee54fc9c1d6b435e68d4b65fba13d2.8e098aee18e8dfe419681df8d62d9842","fullName":"auth/session.spec.ts:23:7","name":"logout clears session and redirects to login","status":"passed","testResultsByEnv":{"default":"357ce0390a90e7b37cf66f8ea8a7bfe6"}}
+{"id":"35ee54fc9c1d6b435e68d4b65fba13d2.8e098aee18e8dfe419681df8d62d9842","fullName":"auth/session.spec.ts:23:7","name":"logout clears session and redirects to login","status":"passed","testResultsByEnv":{"default":"bf2ac007f668efe47bf1a5bc7c026d2f"}}
