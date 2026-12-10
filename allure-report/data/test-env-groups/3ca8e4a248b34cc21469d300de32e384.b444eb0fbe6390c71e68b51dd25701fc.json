@@ -1,1 +1,1 @@
-{"id":"3ca8e4a248b34cc21469d300de32e384.b444eb0fbe6390c71e68b51dd25701fc","fullName":"books/books-import-cover.spec.ts:33:7","name":"imports a book from Google Books and saves it with its cover","status":"passed","testResultsByEnv":{"default":"cc62b66cec40ed2424beca883ad5519e"}}
+{"id":"3ca8e4a248b34cc21469d300de32e384.b444eb0fbe6390c71e68b51dd25701fc","fullName":"books/books-import-cover.spec.ts:33:7","name":"imports a book from Google Books and saves it with its cover","status":"passed","testResultsByEnv":{"default":"2893e83b71d84f215f3bb4f780196c82"}}
