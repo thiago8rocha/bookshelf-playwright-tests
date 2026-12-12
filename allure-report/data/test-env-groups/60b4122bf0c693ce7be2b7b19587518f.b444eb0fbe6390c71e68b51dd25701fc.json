@@ -1,1 +1,1 @@
-{"id":"60b4122bf0c693ce7be2b7b19587518f.b444eb0fbe6390c71e68b51dd25701fc","fullName":"accounts/company.spec.ts:52:7","name":"a CNPJ that is already registered is rejected","status":"passed","testResultsByEnv":{"default":"1f36448476d6c3216e5acc59fe9d3c6b"}}
+{"id":"60b4122bf0c693ce7be2b7b19587518f.b444eb0fbe6390c71e68b51dd25701fc","fullName":"accounts/company.spec.ts:52:7","name":"a CNPJ that is already registered is rejected","status":"passed","testResultsByEnv":{"default":"899ab3f09d330d633bf66c53b4e9c9d1"}}
