@@ -1,1 +1,1 @@
-{"id":"3b6cd886f3f17a77e12e19de0bfa126e.b444eb0fbe6390c71e68b51dd25701fc","fullName":"books/books-delete.spec.ts:16:7","name":"deletes a book and removes it from list","status":"passed","testResultsByEnv":{"default":"3ed6ea6ac6d7326ea52b93a3e5a0c49b"}}
+{"id":"3b6cd886f3f17a77e12e19de0bfa126e.b444eb0fbe6390c71e68b51dd25701fc","fullName":"books/books-delete.spec.ts:16:7","name":"deletes a book and removes it from list","status":"passed","testResultsByEnv":{"default":"8f70739c575cf5510bf757489eddda48"}}

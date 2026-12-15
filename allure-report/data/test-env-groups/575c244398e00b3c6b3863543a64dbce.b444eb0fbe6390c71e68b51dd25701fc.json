@@ -1,1 +1,1 @@
-{"id":"575c244398e00b3c6b3863543a64dbce.b444eb0fbe6390c71e68b51dd25701fc","fullName":"books/books-rating-notes.spec.ts:46:7","name":"clearing the rating and notes while editing removes them","status":"passed","testResultsByEnv":{"default":"61cdf944629b4cd1912b06de8129fefb"}}
+{"id":"575c244398e00b3c6b3863543a64dbce.b444eb0fbe6390c71e68b51dd25701fc","fullName":"books/books-rating-notes.spec.ts:46:7","name":"clearing the rating and notes while editing removes them","status":"passed","testResultsByEnv":{"default":"60a679c2a5577735484d955be4fec07e"}}

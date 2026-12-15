@@ -1,1 +1,1 @@
-{"id":"cf1d11157f32a7df621ca12848814349.b444eb0fbe6390c71e68b51dd25701fc","fullName":"catalog/catalog-moderation.spec.ts:177:7","name":"only admins can open the catalog moderation page","status":"passed","testResultsByEnv":{"default":"556779f25da609858d4b2b1fc202dc4b"}}
+{"id":"cf1d11157f32a7df621ca12848814349.b444eb0fbe6390c71e68b51dd25701fc","fullName":"catalog/catalog-moderation.spec.ts:177:7","name":"only admins can open the catalog moderation page","status":"passed","testResultsByEnv":{"default":"f9fd6af6b55e6f6b6f0fa1a7598e5a78"}}
