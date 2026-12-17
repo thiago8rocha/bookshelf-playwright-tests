@@ -1,1 +1,1 @@
-{"id":"d25026183721b14c5600058fef5f982b.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"store/store.spec.ts:239:7","name":"readers without the buyer role cannot open the bookstore","status":"passed","testResultsByEnv":{"default":"c0194ba267ba7b66a3ca2b2c0b0a9d0a"}}
+{"id":"d25026183721b14c5600058fef5f982b.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"store/store.spec.ts:239:7","name":"readers without the buyer role cannot open the bookstore","status":"passed","testResultsByEnv":{"default":"2b151d5c0ded65cc4b043f49dadad1cf"}}
