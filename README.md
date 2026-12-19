@@ -105,15 +105,9 @@ npm run allure:open
 
 ## Visual Regression
 
-Os snapshots de baseline são gerados por plataforma — Windows localmente e Linux no CI — e ficam salvos em `tests/visual/__snapshots__/`. Devem ser commitados para que o CI possa comparar nas execuções seguintes.
+Os snapshots de baseline ficam em `tests/visual/visual.spec.ts-snapshots/`. Os baselines Linux (`*-linux.png`) pertencem ao CI: cada execução os regenera no Ubuntu e faz o commit `ci: update Linux visual snapshots [skip ci]`.
 
-O CI gera e commita automaticamente os snapshots Linux na primeira execução, evitando falsos positivos de diferença de renderização entre plataformas.
-
-Para atualizar os baselines após mudanças intencionais de UI:
-
-```bash
-npm run snapshots:update
-```
+Não rode `npm run snapshots:update` (ou `--update-snapshots`) localmente: uma execução local no Linux grava os mesmos arquivos `*-linux.png` com fontes diferentes. Para ver um diff, rode `npm run test:visual` e abra o relatório (`npm run test:report`), ou rode os testes na imagem Docker `mcr.microsoft.com/playwright` com a mesma versão do `@playwright/test`, que renderiza de forma próxima ao CI.
 
 ---
 
@@ -147,14 +141,14 @@ Os testes rodam com o navegador em `pt-BR` (`locale` no `playwright.config.ts`),
 
 ### Disparo pelos repositórios da aplicação
 
-Os repositórios [bookshelf-api](https://github.com/bookshelf-web/bookshelf-api) e
-[bookshelf-frontend](https://github.com/bookshelf-web/bookshelf-frontend) têm o workflow **Run E2E Tests**
+Os repositórios [bookshelf-api](https://github.com/Tsundoku-books/bookshelf-api) e
+[bookshelf-frontend](https://github.com/Tsundoku-books/bookshelf-frontend) têm o workflow **Run E2E Tests**
 (*Actions → Run E2E Tests → Run workflow*), que dispara esta suíte (e/ou a outra) sem abrir este repositório.
 Ele usa o secret `E2E_DISPATCH_TOKEN` (PAT com *Actions: read and write* neste repositório).
 
 ### Etapas do pipeline
 
-1. Checkout (org `bookshelf-web`) e build do backend e frontend
+1. Checkout (org `Tsundoku-books`) e build do backend e frontend
 2. Execução dos testes não-visuais (auth, books, dashboard, e2e, network)
 3. Geração e commit automático dos snapshots Linux (visual regression)
 4. Execução dos testes visuais com comparação de snapshots
@@ -169,14 +163,10 @@ Ele usa o secret `E2E_DISPATCH_TOKEN` (PAT com *Actions: read and write* neste r
 ## Troubleshooting
 
 **Snapshots divergindo entre local e CI**
-- Snapshots são gerados por plataforma. Os do Linux são criados automaticamente pelo CI no primeiro push. Não sobrescreva snapshots Linux com capturas feitas no Windows.
+- Os baselines `*-linux.png` são do CI e a renderização local usa outras fontes, então diferenças locais podem não ser regressões. Não atualize nem commite snapshots localmente.
 
 **Testes visuais falhando após mudança de UI intencional**
-```bash
-npm run snapshots:update
-git add tests/visual/__snapshots__/
-git commit -m "Update visual snapshots"
-```
+- Faça commit e push só da mudança de UI ou de teste. O CI regenera os baselines Linux e depois roda a comparação visual.
 
 **Playwright não encontra os browsers**
 ```bash

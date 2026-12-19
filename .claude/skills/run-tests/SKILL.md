@@ -22,7 +22,8 @@ description: Use when running this Playwright suite or part of it, locally again
    - Allure: `npm run allure:report`
    - traces and screenshots of failures are in `test-results/`
 
-Visual tests compare against platform-specific baselines, so a Windows run only compares `*-win32.png`.
+Visual tests compare against the CI-owned `*-linux.png` baselines, so local visual failures can be font differences, not
+regressions. Never run `--update-snapshots` locally; see the `update-visual-snapshots` skill.
 
 ## CI
 - Workflow "Playwright Tests" (`.github/workflows/playwright.yml`): push or pull request to `master`, or run it manually

@@ -2,13 +2,11 @@
  * Visual regression tests — Playwright exclusive.
  *
  * Uses toHaveScreenshot() to detect unintended UI changes.
- * Baselines are generated on first run and committed to the repo.
+ * The Linux baselines belong to CI, which regenerates and commits them;
+ * never update them locally (local fonts differ).
  *
  * Uses the `visualPage` fixture (fixed "Visual User") so the header
  * username is always identical across runs.
- *
- * After any UI change, regenerate baselines with:
- *   npm run snapshots:update
  */
 
 import { test, expect } from '../../fixtures'
