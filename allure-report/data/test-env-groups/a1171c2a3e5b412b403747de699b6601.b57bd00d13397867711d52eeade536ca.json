@@ -1,1 +1,1 @@
-{"id":"a1171c2a3e5b412b403747de699b6601.b57bd00d13397867711d52eeade536ca","fullName":"features/auth/login.feature.spec.js:27:7","name":"Empty email is blocked","status":"passed","testResultsByEnv":{"default":"304fc4cc0ab82bddd6e67fa924d3777d"}}
+{"id":"a1171c2a3e5b412b403747de699b6601.b57bd00d13397867711d52eeade536ca","fullName":"features/auth/login.feature.spec.js:27:7","name":"Empty email is blocked","status":"passed","testResultsByEnv":{"default":"26e5ca274bc5f6f46885a7200770fcf6"}}
