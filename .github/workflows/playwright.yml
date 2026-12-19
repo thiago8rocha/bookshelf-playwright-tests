@@ -56,14 +56,14 @@ jobs:
       - name: Checkout Backend
         uses: actions/checkout@v4
         with:
-          repository: bookshelf-web/bookshelf-api
+          repository: Tsundoku-books/bookshelf-api
           path: backend
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Checkout Frontend
         uses: actions/checkout@v4
         with:
-          repository: bookshelf-web/bookshelf-frontend
+          repository: Tsundoku-books/bookshelf-frontend
           path: frontend
           token: ${{ secrets.GITHUB_TOKEN }}
 
