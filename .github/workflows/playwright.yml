@@ -73,6 +73,9 @@ jobs:
           node-version: '20'
           cache: 'npm'
 
+      - name: Check test conventions
+        run: npm run check:conventions
+
       - name: Install backend dependencies
         working-directory: backend
         run: npm ci

@@ -1,0 +1,19 @@
+{
+  "no-wait-for-timeout": {
+    "tests/books/books-delete.spec.ts": 1,
+    "tests/network/network.spec.ts": 2,
+    "tests/visual/visual.spec.ts": 4
+  },
+  "data-testid-only": {
+    "tests/books/books-create.spec.ts": 8,
+    "tests/books/books-delete.spec.ts": 4,
+    "tests/books/books-edit.spec.ts": 5,
+    "tests/books/books-import-cover.spec.ts": 2,
+    "tests/catalog/catalog-moderation.spec.ts": 7,
+    "tests/dashboard/dashboard.spec.ts": 4,
+    "tests/dashboard/theme.spec.ts": 2,
+    "tests/e2e/user-journey.spec.ts": 5,
+    "tests/network/network.spec.ts": 2,
+    "helpers/pages.ts": 4
+  }
+}
