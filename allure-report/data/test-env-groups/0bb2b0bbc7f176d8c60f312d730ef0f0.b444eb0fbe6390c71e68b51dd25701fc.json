@@ -1,1 +1,1 @@
-{"id":"0bb2b0bbc7f176d8c60f312d730ef0f0.b444eb0fbe6390c71e68b51dd25701fc","fullName":"accounts/admin-users.spec.ts:6:7","name":"only admins can open the user management page","status":"passed","testResultsByEnv":{"default":"55b0a9483c8b1ef1d03be21035786ea0"}}
+{"id":"0bb2b0bbc7f176d8c60f312d730ef0f0.b444eb0fbe6390c71e68b51dd25701fc","fullName":"accounts/admin-users.spec.ts:6:7","name":"only admins can open the user management page","status":"passed","testResultsByEnv":{"default":"e4b9bc805f49dae57d894d560c2161c6"}}
