@@ -1,1 +1,1 @@
-{"id":"902c12805d359e8664b1ed197d6d3566.b444eb0fbe6390c71e68b51dd25701fc","fullName":"accounts/company.spec.ts:65:7","name":"every member of the account only sees their own companies","status":"passed","testResultsByEnv":{"default":"f17dab4359c37c0b1798705d200b894b"}}
+{"id":"902c12805d359e8664b1ed197d6d3566.b444eb0fbe6390c71e68b51dd25701fc","fullName":"accounts/company.spec.ts:65:7","name":"every member of the account only sees their own companies","status":"passed","testResultsByEnv":{"default":"fae6c68e26b3492925392592258b7842"}}

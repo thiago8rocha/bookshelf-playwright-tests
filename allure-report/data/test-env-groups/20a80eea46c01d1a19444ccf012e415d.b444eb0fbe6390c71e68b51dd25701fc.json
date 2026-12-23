@@ -1,1 +1,1 @@
-{"id":"20a80eea46c01d1a19444ccf012e415d.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/register.spec.ts:74:7","name":"keeps the submit button disabled until the terms are accepted","status":"passed","testResultsByEnv":{"default":"ff6bbd37f9a0f0af40d2b045dab63a62"}}
+{"id":"20a80eea46c01d1a19444ccf012e415d.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/register.spec.ts:74:7","name":"keeps the submit button disabled until the terms are accepted","status":"passed","testResultsByEnv":{"default":"a729e0302d5bcd3b76901c35422be60b"}}
