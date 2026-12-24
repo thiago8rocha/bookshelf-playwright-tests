@@ -1,1 +1,1 @@
-{"id":"77142522642c467ca3f37127b58b2de8.b444eb0fbe6390c71e68b51dd25701fc","fullName":"dashboard/dashboard.spec.ts:73:7","name":"stats update immediately after creating a book — no reload needed","status":"passed","testResultsByEnv":{"default":"24650a31b5efc589a55526fc1be17498"}}
+{"id":"77142522642c467ca3f37127b58b2de8.b444eb0fbe6390c71e68b51dd25701fc","fullName":"dashboard/dashboard.spec.ts:73:7","name":"stats update immediately after creating a book — no reload needed","status":"passed","testResultsByEnv":{"default":"1df2faf85c3e9cae27b671140a5dce78"}}

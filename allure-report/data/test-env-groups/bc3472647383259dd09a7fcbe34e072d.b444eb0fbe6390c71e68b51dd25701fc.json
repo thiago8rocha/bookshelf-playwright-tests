@@ -1,1 +1,1 @@
-{"id":"bc3472647383259dd09a7fcbe34e072d.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/terms.spec.ts:22:7","name":"the API records the accepted terms on sign-up","status":"passed","testResultsByEnv":{"default":"4b80f9422f0e56b2527194946f94e59a"}}
+{"id":"bc3472647383259dd09a7fcbe34e072d.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/terms.spec.ts:22:7","name":"the API records the accepted terms on sign-up","status":"passed","testResultsByEnv":{"default":"fdf1899105328cc66039cf0d99f03c9a"}}
