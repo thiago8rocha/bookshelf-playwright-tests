@@ -1,1 +1,1 @@
-{"id":"81b8bdd739136f4f896290de1d29ac61.8e098aee18e8dfe419681df8d62d9842","fullName":"auth/session.spec.ts:30:7","name":"token is removed from localStorage after logout","status":"passed","testResultsByEnv":{"default":"d6a7bc41ce3ef078108e86e51ab3ec5f"}}
+{"id":"81b8bdd739136f4f896290de1d29ac61.8e098aee18e8dfe419681df8d62d9842","fullName":"auth/session.spec.ts:30:7","name":"token is removed from localStorage after logout","status":"passed","testResultsByEnv":{"default":"a8a4daec3e34e002d2653cc291b7ff96"}}

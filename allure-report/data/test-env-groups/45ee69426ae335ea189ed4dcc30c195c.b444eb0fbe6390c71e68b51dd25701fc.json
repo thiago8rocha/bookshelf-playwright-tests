@@ -1,1 +1,1 @@
-{"id":"45ee69426ae335ea189ed4dcc30c195c.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/register.spec.ts:107:7","name":"shows error when API is unreachable","status":"passed","testResultsByEnv":{"default":"335b4caf62a17973c1e2d1c3eaee40a8"}}
+{"id":"45ee69426ae335ea189ed4dcc30c195c.b444eb0fbe6390c71e68b51dd25701fc","fullName":"auth/register.spec.ts:107:7","name":"shows error when API is unreachable","status":"passed","testResultsByEnv":{"default":"8da588b65eec4b7e00f674ecb8a1f6f5"}}
