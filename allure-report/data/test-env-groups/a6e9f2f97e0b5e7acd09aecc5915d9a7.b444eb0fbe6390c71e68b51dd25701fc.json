@@ -1,1 +1,1 @@
-{"id":"a6e9f2f97e0b5e7acd09aecc5915d9a7.b444eb0fbe6390c71e68b51dd25701fc","fullName":"e2e/user-journey.spec.ts:9:7","name":"complete journey: register → create → edit → delete → logout @smoke","status":"passed","testResultsByEnv":{"default":"d3db1b1dbfb8c5108eed2675ed1bdbf5"}}
+{"id":"a6e9f2f97e0b5e7acd09aecc5915d9a7.b444eb0fbe6390c71e68b51dd25701fc","fullName":"e2e/user-journey.spec.ts:9:7","name":"complete journey: register → create → edit → delete → logout @smoke","status":"passed","testResultsByEnv":{"default":"f59e3e46c70f0987f12690232ce65ff0"}}
