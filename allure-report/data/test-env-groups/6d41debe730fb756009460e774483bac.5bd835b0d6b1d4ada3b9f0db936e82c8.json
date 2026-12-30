@@ -1,1 +1,1 @@
-{"id":"6d41debe730fb756009460e774483bac.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"auth/register.spec.ts:23:7","name":"stores token in localStorage after register","status":"passed","testResultsByEnv":{"default":"6e541caff31719055db01fa99592199c"}}
+{"id":"6d41debe730fb756009460e774483bac.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"auth/register.spec.ts:23:7","name":"stores token in localStorage after register","status":"passed","testResultsByEnv":{"default":"949cbcd65c3fa63cc6411c7992e134b5"}}

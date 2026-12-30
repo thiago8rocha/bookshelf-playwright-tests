@@ -1,1 +1,1 @@
-{"id":"0fbee70549a6b95ed480b18c275af705.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"network/network.spec.ts:61:7","name":"dashboard shows loading indicator while fetching data","status":"failed","testResultsByEnv":{"default":"9fbc0e2696b0d399e666335659decfb1"}}
+{"id":"0fbee70549a6b95ed480b18c275af705.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"network/network.spec.ts:61:7","name":"dashboard shows loading indicator while fetching data","status":"passed","testResultsByEnv":{"default":"ac58098ba1343c0aab02949b0dacc54c"}}
