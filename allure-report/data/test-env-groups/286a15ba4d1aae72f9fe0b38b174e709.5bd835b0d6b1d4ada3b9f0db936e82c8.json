@@ -1,1 +1,1 @@
-{"id":"286a15ba4d1aae72f9fe0b38b174e709.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"accounts/roles.spec.ts:75:7","name":"only admins can open the company verification page","status":"passed","testResultsByEnv":{"default":"1694b6eb5653e433439927efc877d125"}}
+{"id":"286a15ba4d1aae72f9fe0b38b174e709.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"accounts/roles.spec.ts:75:7","name":"only admins can open the company verification page","status":"passed","testResultsByEnv":{"default":"8e36ad31cc1d685d93ff0f1e065db227"}}
