@@ -1,1 +1,1 @@
-{"id":"76ce2dafe78e6cb77e05272b7ba3e04f.b444eb0fbe6390c71e68b51dd25701fc","fullName":"accounts/company.spec.ts:41:7","name":"an invalid CNPJ is rejected with a message and the form stays open","status":"passed","testResultsByEnv":{"default":"b478f53d9fe4ea5487153eae5f888789"}}
+{"id":"76ce2dafe78e6cb77e05272b7ba3e04f.b444eb0fbe6390c71e68b51dd25701fc","fullName":"accounts/company.spec.ts:41:7","name":"an invalid CNPJ is rejected with a message and the form stays open","status":"passed","testResultsByEnv":{"default":"ec688027548dd6ca78eb3bdc0841a935"}}
